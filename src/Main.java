@@ -1,0 +1,24 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        String usuario;
+        String senha;
+
+        while (true) {
+            System.out.print("Digite o nome de usuário: ");
+            usuario = scanner.nextLine();
+
+            System.out.print("Digite a senha: ");
+            senha = scanner.nextLine();
+
+            if (senha.equals(usuario)) {
+                System.out.println("Erro: a senha não pode ser igual ao nome de usuário! Tente novamente.");
+            } else {
+                System.out.println("Cadastro realizado com sucesso!");
+                break;
+            }
+        }
+    }
+}
